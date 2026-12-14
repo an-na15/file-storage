@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css">
     <link rel="stylesheet" href="css/userPageStyle.css">
     <script src="js/showForm.js" defer></script>
+    <script src="js/search.js" defer></script>
 </head>
 <body>
     <?php if (!isset($_SESSION['user']) || $_SESSION['user']['userRole'] !== 'user'): ?>
@@ -24,6 +25,8 @@
     unset($_SESSION['message']);
     endif; ?>
 
+    <input class="search" type="text" id="search" placeholder="Введите название файла">
+
     <div class="general-container">
         <div class="add-file-container">
             <button id="add-btn">Добавить файл</button>
@@ -39,7 +42,7 @@
             <?php include 'include/getFiles.php'; 
             foreach ($files as $file):?>
                 <div class="files">
-                    <p>Название: <?= $file['original_name'] ?></p>
+                    <p class="file-name">Название: <?= $file['original_name'] ?></p>
                     <p>Дата: <?= $file['upload_date'] ?></p>
                     <p>Загрузил: <?= $file['uploader_name'] ?></p>
                     <p><a href="php/download.php?id=<?= $file['id'] ?>">Скачать файл</a></p>
