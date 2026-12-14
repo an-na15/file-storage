@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #b5c99a;
+}
+
+.regForm{
+    display: flex;
+    flex-direction: column;
+    background-color: #fffbe6;
+    border-radius: 1rem;
+    padding: 1rem;
+    min-width: 300px;
+    max-width: 600px;
+    margin: auto;
+    margin-top: 7rem;
+}
+
+.regForm label{
+    color: #b5c99a;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.regForm input{
+    height: 2rem;
+    border: 0;
+    border-radius: 0.3rem;
+    background-color: #b5c99a;
+    color: #fffbe6;
+    font-size: 1.2rem;
+    outline: none;
+    padding: 0 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+input::placeholder{
+    color: rgba(255, 251, 230, 0.5);
+    font-size: 1.1rem;
+}
+
+.accept{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.checkbox, .reg-btn{
+    cursor: pointer;
+}
+
+.reg-btn{
+    transition: box-shadow 0.4s;
+}
+
+.reg-btn:hover{
+    box-shadow: 0 10px 24px rgba(181, 201, 154, 0.7);
+}
+
+.message-error{
+    text-align: center;
+    color: red;
+    font-size: 1.2rem;
+    margin: 1rem;
+}
+
+p, a{
+    font-size: 1.2rem;
+    color: #b5c99a;
+}
+
+a{
+    text-decoration: none;
+    transition: all 0.4s ease;
+}
+
+a:hover{
+    text-decoration: underline #b5c99a;
+}
+
+
+@media(width < 600px){
+    .regForm{
+        margin: 3rem 1rem 1rem 1rem;
+    }
+}

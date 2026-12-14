@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Регистрация</title>
+    <link rel="stylesheet" href="css/regStyle.css">
     <script src="js/checkPass.js" defer></script>
 </head>
 <body>
@@ -31,7 +32,7 @@
         <input type="text" required name="fio" id="fio" placeholder="Введите ФИО">
         <div class="accept">
         <label for="accept">Согласен с правилами сайта</label>
-        <input type="checkbox" required name="accept" id="accept">
+        <input class="checkbox" type="checkbox" required name="accept" id="accept">
         </div>
         <input class="reg-btn" type="submit" id="submit" value="Зарегистрироваться">
         <p class="form-text">Есть аккаунт? <a class="link-form" href="authPage.php">Войти</a></p>

@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #b5c99a;
+}
+
+.message-error{
+    text-align: center;
+    color: red;
+    font-size: 1.2rem;
+    margin: 1rem;
+}
+
+.message-error-in-page{
+    text-align: center;
+    color: red;
+    font-size: 1.2rem;
+    margin: 1rem; 
+}
+
+.general-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.button{
+    display: block;
+    margin: 0 auto;
+    width: fit-content;
+    border: 0;
+    border-radius: 0.3rem;
+    background-color:#fffbe6;
+    color: #b5c99a;
+    font-size: 1.2rem;
+    cursor: pointer;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    transition: box-shadow 0.4s;
+}
+
+.button:hover, #add-btn:hover{
+    box-shadow: 0 10px 24px rgba(255, 251, 230, 0.7);
+}
+
+.add-file-container{
+    padding: 1rem;
+}
+
+#add-btn{
+    background-color: #fffbe6;
+    color: #b5c99a;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border: 0;
+    border-radius: 0.3rem;
+    padding: 0.5rem 1.5rem;
+    transition: box-shadow 0.4s;
+    margin-bottom: 1rem;
+}
+
+.add-file{
+    display: none;
+}
+
+.active{
+    display: flex;
+    flex-direction: column;
+    background-color: #fffbe6;
+    border-radius: 1rem;
+    padding: 1rem;
+    min-width: 200px;
+    max-width: 400px;
+    position: relative;
+}
+
+i{
+    position: absolute;
+    right: 0.2rem;
+    top: 0.2rem;
+    color: #b5c99a;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.add-file label{
+    color: #b5c99a;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.add-file input{
+    height: 2rem;
+    border: 0;
+    border-radius: 0.3rem;
+    background-color: #b5c99a;
+    color: #fffbe6;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+input.file{
+    height: auto;
+    padding: 0.3rem;
+}
+
+input[type='file']::file-selector-button{
+    display: flex;
+    flex-direction: column;
+    background-color: #b5c99a;
+    color: #fffbe6;
+    border: #fffbe6 solid 0.1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.download-btn{
+    cursor: pointer;
+    transition: box-shadow 0.4s;
+}
+
+.download-btn:hover, .files a:hover{
+    box-shadow: 0 10px 24px rgba(181, 201, 154, 0.7);
+}
+
+.files-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    
+}
+
+.files{
+    background-color: #fffbe6;
+    color: #b5c99a;
+    font-size: 1.2rem;
+    border-radius: 1rem;
+    padding: 1rem;
+    max-width: 350px;
+}
+
+.files p{
+    margin-bottom: 1rem;
+}
+
+.files a{
+    background-color: #b5c99a;
+    color: #fffbe6;
+    font-size: 1.2rem;
+    border-radius: 0.3rem;
+    padding: 0.5rem;
+    text-decoration: none;
+    transition: box-shadow 0.4s;
+}
+
+.logOut-link{
+    color: #fffbe6;
+    font-size: 1.2rem;
+    margin-left: 1rem;
+    text-decoration: none;
+}
